@@ -1,10 +1,11 @@
-package com.example.bethere;
+package com.example.bethere.webserver;
 
 import android.app.Service;
 import android.content.Intent;
 import android.os.IBinder;
 import android.util.Log;
 import androidx.annotation.Nullable;
+
 import java.io.IOException;
 
 public class WebServerService extends Service {

@@ -1,23 +1,19 @@
-package com.example.bethere;
+package com.example.bethere.webserver;
 
 import android.content.Context;
 import android.content.res.AssetManager;
 import android.util.Log;
+import java.time.LocalDateTime;
 
-import androidx.core.content.ContextCompat;
 import fi.iki.elonen.NanoHTTPD;
-import java.io.ByteArrayInputStream;
+
 import java.io.IOException;
 import java.io.InputStream;
-import java.util.HashMap;
 import java.util.Map;
 
 public class MyWebServer extends NanoHTTPD {
     private Context context;
 
-    public MyWebServer(int port) {
-        super(port);
-    }
     public MyWebServer(int port, Context context) {
         super(port);
         this.context = context;
@@ -36,7 +32,7 @@ public class MyWebServer extends NanoHTTPD {
             return createHtmlResponse("<html><body>" +
                     "<h1>Android Web Server</h1>" +
                     "<p>Сервер запущен на Android устройстве</p>" +
-                    "<p>Время: " + System.currentTimeMillis() + "</p>" +
+                    "<p>Время: " + LocalDateTime.now() + "</p>" +
                     "<p>Доступные методы:</p>" +
                     "<ul>" +
                     "<li><a href='/info'>Информация об устройстве</a></li>" +

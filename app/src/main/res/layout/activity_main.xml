@@ -49,5 +49,4 @@
         android:text="Откройте браузер и перейдите по адресу: http://[ваш-ip]:8080"
         android:layout_marginTop="24dp"
         android:textSize="14sp"/>
-
 </LinearLayout>
